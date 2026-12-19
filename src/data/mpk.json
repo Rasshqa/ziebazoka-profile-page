@@ -1,0 +1,129 @@
+{
+  "period": "2026/2027",
+  "title": "Kepengurusan Majelis Permusyawaratan Kelas Tahun 2026/2027",
+  "bph": [
+    {
+      "role": "Ketua MPK",
+      "name": "Syafira Putri Oksamany",
+      "photoUrl": "/images/mpk-inti/ketua-mpk.png"
+    },
+    {
+      "role": "Wakil Ketua MPK",
+      "name": "Rashqa Andrean Fitrah Sulaeman",
+      "photoUrl": "/images/mpk-inti/wakil-ketua-mpk.png"
+    },
+    {
+      "role": "Sekretaris I MPK",
+      "name": "Zenisti Naydelin",
+      "photoUrl": "/images/mpk-inti/sekretaris-1-mpk.png"
+    },
+    {
+      "role": "Sekretaris II MPK",
+      "name": "Nazhat Al Fadilah",
+      "photoUrl": "/images/mpk-inti/sekretaris-2-mpk.png"
+    },
+    {
+      "role": "Bendahara I MPK",
+      "name": "Sabrina Nathasya Ruswandi",
+      "photoUrl": "/images/mpk-inti/bendahara-1-mpk.png"
+    },
+    {
+      "role": "Bendahara II MPK",
+      "name": "Fania Ramdhan",
+      "photoUrl": "/images/mpk-inti/bendahara-2-mpk.png"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "komisi-a",
+      "code": "Komisi A",
+      "name": "Kesehatan Jasmani & Rohani",
+      "overseesSummary": "Membawahi Seksi Bidang 1, 4, dan 7",
+      "overseesSekbidNumbers": [1, 4, 7],
+      "overseesAdditional": [],
+      "coordinator": {
+        "name": "Muhammad Rofi’i Alawi"
+      },
+      "members": [
+        { "name": "Erika Larisa" },
+        { "name": "Abdul Rasyid" },
+        { "name": "Muhammad Syifanurhikmah" },
+        { "name": "Rahma Nur Ramadhani" },
+        { "name": "Fadila Rahma Putri" }
+      ]
+    },
+    {
+      "id": "komisi-b",
+      "code": "Komisi B",
+      "name": "Budi Pekerti Luhur dan Bela Negara",
+      "overseesSummary": "Membawahi Seksi Bidang 2, 3, dan 5",
+      "overseesSekbidNumbers": [2, 3, 5],
+      "overseesAdditional": [],
+      "coordinator": {
+        "name": "Aninda Zahra Nirmala"
+      },
+      "members": [
+        { "name": "Puspita Mashpupatul K" },
+        { "name": "Nadia Oktaviana" },
+        { "name": "Nesya Kirani Nurrofi" },
+        { "name": "Aura Seftiani" },
+        { "name": "Muhammad Hafizh Nur Murslimin" },
+        { "name": "Farrel Fawwaz Firjatuloh" },
+        { "name": "Yara Yobiyana Anugrah" },
+        { "name": "Rindu Keyla Hermawan" }
+      ]
+    },
+    {
+      "id": "komisi-c",
+      "code": "Komisi C",
+      "name": "Kreativitas, Kewirausahaan, dan Administrasi",
+      "overseesSummary": "Membawahi Sekretaris OSIS, Bendahara OSIS, dan Seksi Bidang 6",
+      "overseesSekbidNumbers": [6],
+      "overseesAdditional": ["Sekretaris OSIS", "Bendahara OSIS"],
+      "coordinator": {
+        "name": "Mutia Nur Kamilah"
+      },
+      "members": [
+        { "name": "Ahmad Fakhry Iskandar" },
+        { "name": "Sakila Khumaira Riswanti" },
+        { "name": "Cindy Pevita Aurera" },
+        { "name": "Kaka Pradita" },
+        { "name": "Rifiansyah" }
+      ]
+    },
+    {
+      "id": "komisi-d",
+      "code": "Komisi D",
+      "name": "Seni Budaya dan Keterampilan",
+      "overseesSummary": "Membawahi Seksi Bidang 8",
+      "overseesSekbidNumbers": [8],
+      "overseesAdditional": [],
+      "coordinator": {
+        "name": "Zalfa Nurfaizah"
+      },
+      "members": [
+        { "name": "Raysa Anjani Putri" },
+        { "name": "Nilam Astuti Aziz" },
+        { "name": "Nika Vanisa Meilani" },
+        { "name": "Kanaya Adlin Hendarsyah" }
+      ]
+    },
+    {
+      "id": "komisi-e",
+      "code": "Komisi E",
+      "name": "Teknologi Informasi dan Komunikasi",
+      "overseesSummary": "Membawahi Seksi Bidang 9 dan 10",
+      "overseesSekbidNumbers": [9, 10],
+      "overseesAdditional": [],
+      "coordinator": {
+        "name": "Mutiara Anggraeni Agustina"
+      },
+      "members": [
+        { "name": "Nufitri Amelia Putri" },
+        { "name": "Alia Syibilla Diyi" },
+        { "name": "Meyriska Syifa Azahra" },
+        { "name": "Tania Ananda" }
+      ]
+    }
+  ]
+}

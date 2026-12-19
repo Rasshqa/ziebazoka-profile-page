@@ -1,0 +1,174 @@
+{
+  "period": "2026/2027",
+  "title": "Kepengurusan Organisasi Siswa Intra Sekolah Tahun 2026/2027",
+  "bph": [
+    {
+      "role": "Ketua OSIS",
+      "name": "Azzahra Fiqhia"
+    },
+    {
+      "role": "Wakil Ketua OSIS",
+      "name": "Sandra Wulan Salsabila"
+    },
+    {
+      "role": "Sekretaris I OSIS",
+      "name": "Siti Apipah"
+    },
+    {
+      "role": "Sekretaris II OSIS",
+      "name": "Nuraini Aprilyawan"
+    },
+    {
+      "role": "Bendahara I OSIS",
+      "name": "Ajeng Libya Pratiwi"
+    },
+    {
+      "role": "Bendahara II OSIS",
+      "name": "Mega Siva Marhaeni"
+    }
+  ],
+  "sekbids": [
+    {
+      "number": 1,
+      "code": "SEKBID 1",
+      "name": "Keimanan dan Ketakwaan Terhadap Tuhan yang Maha Esa",
+      "coordinator": {
+        "name": "Widiyati"
+      },
+      "members": [
+        { "name": "Anisa Rahma Fauziyah" },
+        { "name": "Diva Febrianti" },
+        { "name": "Ridhatul Hamidah" },
+        { "name": "Nazwa Daniansyah" },
+        { "name": "Hilda Munjiah" }
+      ]
+    },
+    {
+      "number": 2,
+      "code": "SEKBID 2",
+      "name": "Budi Pekerti Luhur atau Akhlak Mulia",
+      "coordinator": {
+        "name": "Vira Aswinda"
+      },
+      "members": [
+        { "name": "Jihan Nuraeni" },
+        { "name": "Ghiyas Innamul Haq" },
+        { "name": "Ridho Priatna" }
+      ]
+    },
+    {
+      "number": 3,
+      "code": "SEKBID 3",
+      "name": "Kepribadian Unggul, Wawasan Kebangsaan, dan Bela Negara",
+      "coordinator": {
+        "name": "Firza Ramandha Nugraha"
+      },
+      "members": [
+        { "name": "Khiran Meiliana Susanto" },
+        { "name": "Fahira Rahma Qalbina" },
+        { "name": "Keisha Adya Mecca" },
+        { "name": "Aulia Dwi Permana" },
+        { "name": "Denis Al Khahfi" }
+      ]
+    },
+    {
+      "number": 4,
+      "code": "SEKBID 4",
+      "name": "Prestasi Akademik, Seni, dan Olahraga Sesuai Minat dan Bakat",
+      "coordinator": {
+        "name": "Ajeng Permata Hati"
+      },
+      "members": [
+        { "name": "Yolanda Oktavia" },
+        { "name": "Rengganis Salindri Senja" },
+        { "name": "Chairunnisa Salsabilla Putri" },
+        { "name": "Raisya Putri Patria" },
+        { "name": "Syahnaz Aurelia Hilman" }
+      ]
+    },
+    {
+      "number": 5,
+      "code": "SEKBID 5",
+      "name": "Demokrasi, Hak Asasi Manusia, Pendidikan Politik, Lingkungan Hidup, Kepekaan dan Toleransi Sosial Konteks Masyarakat Plural",
+      "coordinator": {
+        "name": "M. Fikriyandi"
+      },
+      "members": [
+        { "name": "Nurrizka Maharani Putri" },
+        { "name": "Dera Rusmiati" },
+        { "name": "Yusriyyah Nurrii Husni" },
+        { "name": "Zahra Septinariah" },
+        { "name": "Nazwa Fauziah" }
+      ]
+    },
+    {
+      "number": 6,
+      "code": "SEKBID 6",
+      "name": "Kreativitas, Keterampilan, dan Kewirausahaan",
+      "coordinator": {
+        "name": "Nursyifa Assawwala"
+      },
+      "members": [
+        { "name": "Raisa Aurelia Ramadhani" },
+        { "name": "Devi Siti Larasati" },
+        { "name": "Ayu Handini" },
+        { "name": "Maulida Kamalia Habsoh" }
+      ]
+    },
+    {
+      "number": 7,
+      "code": "SEKBID 7",
+      "name": "Kualitas Jasmani, Kesehatan dan Gizi Berbasis Sumber Gizi yang Terdiversifikasi",
+      "coordinator": {
+        "name": "M. Nizar Khadafi"
+      },
+      "members": [
+        { "name": "Fauziyah Kamiliya Imtiyaz" },
+        { "name": "Nacila Septyana Rinaldy" },
+        { "name": "Resti Suswanti" },
+        { "name": "Gema Ramadhan" }
+      ]
+    },
+    {
+      "number": 8,
+      "code": "SEKBID 8",
+      "name": "Sastra dan Budaya",
+      "coordinator": {
+        "name": "Siti Julfa"
+      },
+      "members": [
+        { "name": "Destiana Dwi Putri" },
+        { "name": "Nikeisha Laiqa Fazila" },
+        { "name": "Siti Fadilah" },
+        { "name": "Salfa Julianti" },
+        { "name": "Kiara Dwi Ramadhani" }
+      ]
+    },
+    {
+      "number": 9,
+      "code": "SEKBID 9",
+      "name": "Teknologi Informasi dan Komunikasi",
+      "coordinator": {
+        "name": "Aleyda Rachma"
+      },
+      "members": [
+        { "name": "Alfi Muhammad Fadlan" },
+        { "name": "Fuzia Septirhamdona" },
+        { "name": "Amaira Nissa Ramadhani" }
+      ]
+    },
+    {
+      "number": 10,
+      "code": "SEKBID 10",
+      "name": "Komunikasi Dalam Bahasa Inggris",
+      "coordinator": {
+        "name": "Syifa Lestari"
+      },
+      "members": [
+        { "name": "Fahriz Ananda Pratama" },
+        { "name": "Khanesya Adinda Syahrifa" },
+        { "name": "Kikania Rebee Muslimah" }
+      ]
+    }
+  ]
+}

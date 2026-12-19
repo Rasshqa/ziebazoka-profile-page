@@ -1,0 +1,25 @@
+{
+  "name": "ZIEBAZOKA",
+  "fullName": "OSIS & MPK SMK Negeri 1 Cianjur",
+  "schoolName": "SMK Negeri 1 Cianjur",
+  "schoolAlias": "SMAKZIE",
+  "period": "2026/2027",
+  "tagline": "Wadah Aspirasi, Kepemimpinan, dan Karya Pelajar SMK Negeri 1 Cianjur",
+  "description": "ZIEBAZOKA merupakan identitas resmi Organisasi Siswa Intra Sekolah (OSIS) dan Majelis Permusyawaratan Kelas (MPK) SMK Negeri 1 Cianjur. Kami hadir sebagai ruang kolaborasi, pengawasan aspirasi, dan penggerak kegiatan positif seluruh peserta didik.",
+  "logoPath": "/images/logo-ziebazoka.png",
+  "vision": null,
+  "missions": [],
+  "socials": [
+    {
+      "platform": "Instagram",
+      "handle": "@ziebazoka",
+      "url": "https://instagram.com/ziebazoka"
+    }
+  ],
+  "contact": {
+    "address": "Jl. Siliwangi No. 41, Sawah Gede, Kec. Cianjur",
+    "city": "Kabupaten Cianjur, Jawa Barat",
+    "email": null,
+    "operationalHours": "Senin – Jumat, 07.00 – 15.30 WIB"
+  }
+}
