@@ -3,6 +3,7 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { MemberSilhouette } from "@/components/ui/member-silhouette";
 
 export interface CarouselMemberItem {
   id: string;
@@ -15,13 +16,6 @@ interface MemberCarouselProps {
   items: CarouselMemberItem[];
   size?: "hero" | "compact";
   ariaLabel?: string;
-}
-
-function getInitials(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (parts.length === 0) return "?";
-  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
-  return `${parts[0][0]}${parts[1][0]}`.toUpperCase();
 }
 
 function getCircularOffset(
@@ -72,29 +66,7 @@ function MemberPortrait({
     );
   }
 
-  return (
-    <div
-      aria-hidden="true"
-      className={`relative flex select-none flex-col items-center justify-end overflow-hidden rounded-t-full rounded-b-2xl bg-gradient-to-b from-primary via-primary to-primary-hover text-text-on-primary shadow-[0_24px_48px_-14px_rgba(11,19,43,0.45)] ring-1 ring-white/15 ${frameSize}`}
-    >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_26%,rgba(37,99,235,0.34),transparent_65%)]" />
-      <div className="pointer-events-none absolute inset-x-6 top-6 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent" />
-      <div className="relative mb-auto mt-10 flex flex-col items-center">
-        <span
-          className={`font-display font-bold tracking-wider text-white/95 ${
-            compact ? "text-4xl" : "text-5xl sm:text-6xl"
-          }`}
-        >
-          {getInitials(item.name)}
-        </span>
-      </div>
-      <div className="relative w-full border-t border-white/15 bg-white/8 px-3 py-2.5 text-center backdrop-blur-xs">
-        <span className="block truncate text-[10px] font-semibold uppercase tracking-widest text-white/80">
-          {item.role}
-        </span>
-      </div>
-    </div>
-  );
+  return <MemberSilhouette featured={isCenter} className={frameSize} />;
 }
 
 export function MemberCarousel({

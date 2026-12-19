@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { MemberCarousel } from "@/components/sections/member-carousel";
+import { MemberSilhouette } from "@/components/ui/member-silhouette";
 import { Reveal } from "@/components/ui/reveal";
 import { EmptyState } from "@/components/ui/state-views";
 import { FIXED_LOGOS } from "@/lib/defaults/site-defaults";
@@ -26,13 +27,6 @@ interface LeadershipTabsProps {
 }
 
 type ActiveTab = "mpk" | "osis";
-
-function getInitials(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (parts.length === 0) return "?";
-  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
-  return `${parts[0][0]}${parts[1][0]}`.toUpperCase();
-}
 
 function CutoutMemberFigure({
   name,
@@ -71,20 +65,12 @@ function CutoutMemberFigure({
             className="object-contain object-bottom drop-shadow-[0_14px_22px_rgba(11,19,43,0.18)]"
           />
         ) : (
-          <div
-            aria-hidden="true"
-            className={`relative flex flex-col items-center justify-end overflow-hidden rounded-t-full bg-gradient-to-b from-primary/90 via-primary/80 to-primary/15 text-white ${
-              featured ? "h-52 w-40 sm:h-60 sm:w-44" : "h-36 w-28 sm:h-44 sm:w-32"
-            }`}
-          >
-            <span
-              className={`mb-auto mt-8 font-display font-bold tracking-wider text-white/95 ${
-                featured ? "text-4xl sm:text-5xl" : "text-2xl sm:text-3xl"
-              }`}
-            >
-              {getInitials(name)}
-            </span>
-          </div>
+          <MemberSilhouette
+            featured={featured}
+            className={
+              featured ? "h-56 w-44 sm:h-68 sm:w-52" : "h-40 w-32 sm:h-48 sm:w-38"
+            }
+          />
         )}
       </div>
 
