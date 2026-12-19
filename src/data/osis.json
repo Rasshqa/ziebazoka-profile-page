@@ -4,27 +4,33 @@
   "bph": [
     {
       "role": "Ketua OSIS",
-      "name": "Azzahra Fiqhia"
+      "name": "Azzahra Fiqhia",
+      "photoUrl": "/images/osis-inti/ketua-osis.webp"
     },
     {
       "role": "Wakil Ketua OSIS",
-      "name": "Sandra Wulan Salsabila"
+      "name": "Sandra Wulan Salsabila",
+      "photoUrl": "/images/osis-inti/wakil-ketua-osis.webp"
     },
     {
       "role": "Sekretaris I OSIS",
-      "name": "Siti Apipah"
+      "name": "Siti Apipah",
+      "photoUrl": "/images/osis-inti/sekretaris-1-osis.webp"
     },
     {
       "role": "Sekretaris II OSIS",
-      "name": "Nuraini Aprilyawan"
+      "name": "Nuraini Aprilyawan",
+      "photoUrl": "/images/osis-inti/sekretaris-2-osis.webp"
     },
     {
       "role": "Bendahara I OSIS",
-      "name": "Ajeng Libya Pratiwi"
+      "name": "Ajeng Libya Pratiwi",
+      "photoUrl": "/images/osis-inti/bendahara-1-osis.webp"
     },
     {
       "role": "Bendahara II OSIS",
-      "name": "Mega Siva Marhaeni"
+      "name": "Mega Siva Marhaeni",
+      "photoUrl": "/images/osis-inti/bendahara-2-osis.webp"
     }
   ],
   "sekbids": [

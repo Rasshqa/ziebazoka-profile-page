@@ -67,6 +67,7 @@ async function seed() {
           body: "OSIS" as const,
           role: officer.role,
           name: officer.name,
+          photoUrl: officer.photoUrl ?? null,
           sortOrder: index,
         })),
       );

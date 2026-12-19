@@ -126,7 +126,7 @@ export function buildFallbackSiteData(): PublicSiteData {
         id: `fallback-osis-bph-${idx}`,
         role: o.role,
         name: o.name,
-        photoUrl: null,
+        photoUrl: o.photoUrl ?? null,
       })),
       sekbids,
     },
