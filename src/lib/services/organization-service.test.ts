@@ -42,8 +42,8 @@ describe("organization-service", () => {
     const stats = getMpkMemberStats(result.data);
     expect(stats.bphCount).toBe(6);
     expect(stats.commissionCount).toBe(5);
-    expect(stats.commissionMemberCount).toBe(16);
-    expect(stats.totalMembers).toBe(22);
+    expect(stats.commissionMemberCount).toBe(18);
+    expect(stats.totalMembers).toBe(24);
   });
 
   it("memuat Pengurus Inti dan 10 Seksi Bidang OSIS 2026/2027 secara lengkap", () => {

@@ -53,6 +53,10 @@
         {
           "name": "Erika Larisa",
           "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-a-erika.webp"
+        },
+        {
+          "name": "Amsya Nurhafiza",
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-a-amsya.webp"
         }
       ]
     },
@@ -89,8 +93,8 @@
           "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-aura.webp"
         },
         {
-          "name": "Rindu Keyla Hermawan",
-          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-keyla.webp"
+          "name": "Latifah Nurul Rahmah",
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-latifah.webp"
         }
       ]
     },
@@ -140,7 +144,11 @@
           "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-raysa.webp"
         },
         {
-          "name": "Nika Vanisa Meilani",
+          "name": "Shofi Siti Nur Maulida",
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-shofi.webp"
+        },
+        {
+          "name": "Vanesha Deliana Fitri",
           "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-nika.webp"
         }
       ]
