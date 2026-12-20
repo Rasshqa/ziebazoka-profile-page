@@ -57,13 +57,15 @@ function CutoutMemberFigure({
         />
 
         {photoUrl ? (
-          <Image
-            src={photoUrl}
-            alt={`Foto ${name}, ${role}`}
-            fill
-            sizes={featured ? "224px" : "160px"}
-            className="object-contain object-bottom drop-shadow-[0_14px_22px_rgba(11,19,43,0.18)]"
-          />
+          <div className="relative h-full w-full [mask-image:linear-gradient(to_bottom,black_88%,transparent_100%)]">
+            <Image
+              src={photoUrl}
+              alt={`Foto ${name}, ${role}`}
+              fill
+              sizes={featured ? "224px" : "160px"}
+              className="object-contain object-bottom drop-shadow-[0_14px_22px_rgba(11,19,43,0.18)]"
+            />
+          </div>
         ) : (
           <MemberSilhouette
             featured={featured}

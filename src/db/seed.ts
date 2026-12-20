@@ -117,6 +117,10 @@ async function seed() {
           overseesSummary: commission.overseesSummary,
           overseesAdditional: commission.overseesAdditional,
           coordinatorName: commission.coordinator.name,
+          coordinatorPhotoUrl:
+            "photoUrl" in commission.coordinator
+              ? commission.coordinator.photoUrl
+              : null,
           sortOrder: i,
         })
         .returning({ id: mpkCommissions.id });
@@ -138,6 +142,7 @@ async function seed() {
           commission.members.map((member, memberIndex) => ({
             commissionId: createdCommission.id,
             name: member.name,
+            photoUrl: "photoUrl" in member ? member.photoUrl : null,
             sortOrder: memberIndex,
           })),
         );

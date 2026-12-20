@@ -94,11 +94,12 @@ export function buildFallbackSiteData(): PublicSiteData {
         name: item.name,
       })),
     coordinatorName: c.coordinator.name,
-    coordinatorPhotoUrl: null,
+    coordinatorPhotoUrl:
+      ("photoUrl" in c.coordinator ? c.coordinator.photoUrl : null) ?? null,
     members: c.members.map((m, idx) => ({
       id: `${c.id}-member-${idx}`,
       name: m.name,
-      photoUrl: null,
+      photoUrl: ("photoUrl" in m ? m.photoUrl : null) ?? null,
     })),
   }));
 

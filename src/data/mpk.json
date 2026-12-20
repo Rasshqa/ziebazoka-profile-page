@@ -39,17 +39,33 @@
       "code": "Komisi A",
       "name": "Kesehatan Jasmani & Rohani",
       "overseesSummary": "Membawahi Seksi Bidang 1, 4, dan 7",
-      "overseesSekbidNumbers": [1, 4, 7],
+      "overseesSekbidNumbers": [
+        1,
+        4,
+        7
+      ],
       "overseesAdditional": [],
       "coordinator": {
-        "name": "Muhammad Rofi’i Alawi"
+        "name": "Muhammad Rofi’i Alawi",
+        "photoUrl": "/images/mpk-komisi/komisi-a-koordinator.webp"
       },
       "members": [
-        { "name": "Erika Larisa" },
-        { "name": "Abdul Rasyid" },
-        { "name": "Muhammad Syifanurhikmah" },
-        { "name": "Rahma Nur Ramadhani" },
-        { "name": "Fadila Rahma Putri" }
+        {
+          "name": "Erika Larisa",
+          "photoUrl": "/images/mpk-komisi/komisi-a-erika.webp"
+        },
+        {
+          "name": "Abdul Rasyid"
+        },
+        {
+          "name": "Muhammad Syifanurhikmah"
+        },
+        {
+          "name": "Rahma Nur Ramadhani"
+        },
+        {
+          "name": "Fadila Rahma Putri"
+        }
       ]
     },
     {
@@ -57,20 +73,46 @@
       "code": "Komisi B",
       "name": "Budi Pekerti Luhur dan Bela Negara",
       "overseesSummary": "Membawahi Seksi Bidang 2, 3, dan 5",
-      "overseesSekbidNumbers": [2, 3, 5],
+      "overseesSekbidNumbers": [
+        2,
+        3,
+        5
+      ],
       "overseesAdditional": [],
       "coordinator": {
-        "name": "Aninda Zahra Nirmala"
+        "name": "Aninda Zahra Nirmala",
+        "photoUrl": "/images/mpk-komisi/komisi-b-koordinator.webp"
       },
       "members": [
-        { "name": "Puspita Mashpupatul K" },
-        { "name": "Nadia Oktaviana" },
-        { "name": "Nesya Kirani Nurrofi" },
-        { "name": "Aura Seftiani" },
-        { "name": "Muhammad Hafizh Nur Murslimin" },
-        { "name": "Farrel Fawwaz Firjatuloh" },
-        { "name": "Yara Yobiyana Anugrah" },
-        { "name": "Rindu Keyla Hermawan" }
+        {
+          "name": "Puspita Mashpupatul K",
+          "photoUrl": "/images/mpk-komisi/komisi-b-puspita.webp"
+        },
+        {
+          "name": "Nadia Oktaviana",
+          "photoUrl": "/images/mpk-komisi/komisi-b-nadia.webp"
+        },
+        {
+          "name": "Nesya Kirani Nurrofi",
+          "photoUrl": "/images/mpk-komisi/komisi-b-nesya.webp"
+        },
+        {
+          "name": "Aura Seftiani",
+          "photoUrl": "/images/mpk-komisi/komisi-b-aura.webp"
+        },
+        {
+          "name": "Muhammad Hafizh Nur Murslimin"
+        },
+        {
+          "name": "Farrel Fawwaz Firjatuloh"
+        },
+        {
+          "name": "Yara Yobiyana Anugrah"
+        },
+        {
+          "name": "Rindu Keyla Hermawan",
+          "photoUrl": "/images/mpk-komisi/komisi-b-keyla.webp"
+        }
       ]
     },
     {
@@ -78,17 +120,35 @@
       "code": "Komisi C",
       "name": "Kreativitas, Kewirausahaan, dan Administrasi",
       "overseesSummary": "Membawahi Sekretaris OSIS, Bendahara OSIS, dan Seksi Bidang 6",
-      "overseesSekbidNumbers": [6],
-      "overseesAdditional": ["Sekretaris OSIS", "Bendahara OSIS"],
+      "overseesSekbidNumbers": [
+        6
+      ],
+      "overseesAdditional": [
+        "Sekretaris OSIS",
+        "Bendahara OSIS"
+      ],
       "coordinator": {
-        "name": "Mutia Nur Kamilah"
+        "name": "Mutia Nur Kamilah",
+        "photoUrl": "/images/mpk-komisi/komisi-c-koordinator.webp"
       },
       "members": [
-        { "name": "Ahmad Fakhry Iskandar" },
-        { "name": "Sakila Khumaira Riswanti" },
-        { "name": "Cindy Pevita Aurera" },
-        { "name": "Kaka Pradita" },
-        { "name": "Rifiansyah" }
+        {
+          "name": "Ahmad Fakhry Iskandar",
+          "photoUrl": "/images/mpk-komisi/komisi-c-ahmad.webp"
+        },
+        {
+          "name": "Sakila Khumaira Riswanti",
+          "photoUrl": "/images/mpk-komisi/komisi-c-sakila.webp"
+        },
+        {
+          "name": "Cindy Pevita Aurera"
+        },
+        {
+          "name": "Kaka Pradita"
+        },
+        {
+          "name": "Rifiansyah"
+        }
       ]
     },
     {
@@ -96,16 +156,29 @@
       "code": "Komisi D",
       "name": "Seni Budaya dan Keterampilan",
       "overseesSummary": "Membawahi Seksi Bidang 8",
-      "overseesSekbidNumbers": [8],
+      "overseesSekbidNumbers": [
+        8
+      ],
       "overseesAdditional": [],
       "coordinator": {
-        "name": "Zalfa Nurfaizah"
+        "name": "Zalfa Nurfaizah",
+        "photoUrl": "/images/mpk-komisi/komisi-d-koordinator.webp"
       },
       "members": [
-        { "name": "Raysa Anjani Putri" },
-        { "name": "Nilam Astuti Aziz" },
-        { "name": "Nika Vanisa Meilani" },
-        { "name": "Kanaya Adlin Hendarsyah" }
+        {
+          "name": "Raysa Anjani Putri",
+          "photoUrl": "/images/mpk-komisi/komisi-d-raysa.webp"
+        },
+        {
+          "name": "Nilam Astuti Aziz"
+        },
+        {
+          "name": "Nika Vanisa Meilani",
+          "photoUrl": "/images/mpk-komisi/komisi-d-nika.webp"
+        },
+        {
+          "name": "Kanaya Adlin Hendarsyah"
+        }
       ]
     },
     {
@@ -113,16 +186,29 @@
       "code": "Komisi E",
       "name": "Teknologi Informasi dan Komunikasi",
       "overseesSummary": "Membawahi Seksi Bidang 9 dan 10",
-      "overseesSekbidNumbers": [9, 10],
+      "overseesSekbidNumbers": [
+        9,
+        10
+      ],
       "overseesAdditional": [],
       "coordinator": {
-        "name": "Mutiara Anggraeni Agustina"
+        "name": "Mutiara Anggraeni Agustina",
+        "photoUrl": "/images/mpk-komisi/komisi-e-koordinator.webp"
       },
       "members": [
-        { "name": "Nufitri Amelia Putri" },
-        { "name": "Alia Syibilla Diyi" },
-        { "name": "Meyriska Syifa Azahra" },
-        { "name": "Tania Ananda" }
+        {
+          "name": "Nufitri Amelia Putri",
+          "photoUrl": "/images/mpk-komisi/komisi-e-nufitri.webp"
+        },
+        {
+          "name": "Alia Syibilla Diyi"
+        },
+        {
+          "name": "Meyriska Syifa Azahra"
+        },
+        {
+          "name": "Tania Ananda"
+        }
       ]
     }
   ]
