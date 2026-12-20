@@ -47,12 +47,12 @@
       "overseesAdditional": [],
       "coordinator": {
         "name": "Muhammad Rofi’i Alawi",
-        "photoUrl": "/images/mpk-komisi/komisi-a-koordinator.webp"
+        "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-a-koordinator.webp"
       },
       "members": [
         {
           "name": "Erika Larisa",
-          "photoUrl": "/images/mpk-komisi/komisi-a-erika.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-a-erika.webp"
         }
       ]
     },
@@ -69,28 +69,28 @@
       "overseesAdditional": [],
       "coordinator": {
         "name": "Aninda Zahra Nirmala",
-        "photoUrl": "/images/mpk-komisi/komisi-b-koordinator.webp"
+        "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-koordinator.webp"
       },
       "members": [
         {
           "name": "Puspita Mashpupatul K",
-          "photoUrl": "/images/mpk-komisi/komisi-b-puspita.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-puspita.webp"
         },
         {
           "name": "Nadia Oktaviana",
-          "photoUrl": "/images/mpk-komisi/komisi-b-nadia.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-nadia.webp"
         },
         {
           "name": "Nesya Kirani Nurrofi",
-          "photoUrl": "/images/mpk-komisi/komisi-b-nesya.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-nesya.webp"
         },
         {
           "name": "Aura Seftiani",
-          "photoUrl": "/images/mpk-komisi/komisi-b-aura.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-aura.webp"
         },
         {
           "name": "Rindu Keyla Hermawan",
-          "photoUrl": "/images/mpk-komisi/komisi-b-keyla.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-b-keyla.webp"
         }
       ]
     },
@@ -108,16 +108,16 @@
       ],
       "coordinator": {
         "name": "Mutia Nur Kamilah",
-        "photoUrl": "/images/mpk-komisi/komisi-c-koordinator.webp"
+        "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-c-koordinator.webp"
       },
       "members": [
         {
           "name": "Ahmad Fakhry Iskandar",
-          "photoUrl": "/images/mpk-komisi/komisi-c-ahmad.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-c-ahmad.webp"
         },
         {
           "name": "Sakila Khumaira Riswanti",
-          "photoUrl": "/images/mpk-komisi/komisi-c-sakila.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-c-sakila.webp"
         }
       ]
     },
@@ -132,16 +132,16 @@
       "overseesAdditional": [],
       "coordinator": {
         "name": "Zalfa Nurfaizah",
-        "photoUrl": "/images/mpk-komisi/komisi-d-koordinator.webp"
+        "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-koordinator.webp"
       },
       "members": [
         {
           "name": "Raysa Anjani Putri",
-          "photoUrl": "/images/mpk-komisi/komisi-d-raysa.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-raysa.webp"
         },
         {
           "name": "Nika Vanisa Meilani",
-          "photoUrl": "/images/mpk-komisi/komisi-d-nika.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-d-nika.webp"
         }
       ]
     },
@@ -157,12 +157,12 @@
       "overseesAdditional": [],
       "coordinator": {
         "name": "Mutiara Anggraeni Agustina",
-        "photoUrl": "/images/mpk-komisi/komisi-e-koordinator.webp"
+        "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-e-koordinator.webp"
       },
       "members": [
         {
           "name": "Nufitri Amelia Putri",
-          "photoUrl": "/images/mpk-komisi/komisi-e-nufitri.webp"
+          "photoUrl": "https://dfpe5js8sozjeqqu.public.blob.vercel-storage.com/members/mpk-komisi/komisi-e-nufitri.webp"
         }
       ]
     }

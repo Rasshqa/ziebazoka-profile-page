@@ -46,15 +46,17 @@ export const organizationSchema = z.object({
   }),
 });
 
+const imageUrlSchema = z.union([internalImagePathSchema, httpsUrlSchema]);
+
 export const memberSchema = z.object({
   name: z.string().min(1),
-  photoUrl: internalImagePathSchema.optional(),
+  photoUrl: imageUrlSchema.optional(),
 });
 
 export const bphMemberSchema = z.object({
   role: z.string().min(1),
   name: z.string().min(1),
-  photoUrl: internalImagePathSchema.optional(),
+  photoUrl: imageUrlSchema.optional(),
 });
 
 export const mpkCommissionSchema = z.object({
