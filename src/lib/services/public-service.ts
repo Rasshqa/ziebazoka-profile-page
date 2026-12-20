@@ -68,11 +68,14 @@ export function buildFallbackSiteData(): PublicSiteData {
     code: s.code,
     name: s.name,
     coordinatorName: s.coordinator?.name ?? null,
-    coordinatorPhotoUrl: null,
+    coordinatorPhotoUrl:
+      (s.coordinator && "photoUrl" in s.coordinator
+        ? s.coordinator.photoUrl
+        : null) ?? null,
     members: s.members.map((m, idx) => ({
       id: `fallback-sekbid-${s.number}-member-${idx}`,
       name: m.name,
-      photoUrl: null,
+      photoUrl: ("photoUrl" in m ? m.photoUrl : null) ?? null,
     })),
   }));
 

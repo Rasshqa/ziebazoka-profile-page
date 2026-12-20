@@ -83,6 +83,10 @@ async function seed() {
           code: sekbid.code,
           name: sekbid.name,
           coordinatorName: sekbid.coordinator?.name ?? null,
+          coordinatorPhotoUrl:
+            sekbid.coordinator && "photoUrl" in sekbid.coordinator
+              ? sekbid.coordinator.photoUrl
+              : null,
           sortOrder: index,
         })),
       )
@@ -99,6 +103,7 @@ async function seed() {
           sekbid.members.map((member, memberIndex) => ({
             sekbidId,
             name: member.name,
+            photoUrl: "photoUrl" in member ? member.photoUrl : null,
             sortOrder: memberIndex,
           })),
         );

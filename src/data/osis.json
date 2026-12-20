@@ -39,14 +39,30 @@
       "code": "SEKBID 1",
       "name": "Keimanan dan Ketakwaan Terhadap Tuhan yang Maha Esa",
       "coordinator": {
-        "name": "Widiyati"
+        "name": "Widiyati",
+        "photoUrl": "/images/osis-sekbid/sekbid-1-koordinator.webp"
       },
       "members": [
-        { "name": "Anisa Rahma Fauziyah" },
-        { "name": "Diva Febrianti" },
-        { "name": "Ridhatul Hamidah" },
-        { "name": "Nazwa Daniansyah" },
-        { "name": "Hilda Munjiah" }
+        {
+          "name": "Anisa Rahma Fauziyah",
+          "photoUrl": "/images/osis-sekbid/sekbid-1-anisa-rahma-fauziyah.webp"
+        },
+        {
+          "name": "Diva Febrianti",
+          "photoUrl": "/images/osis-sekbid/sekbid-1-diva-febrianti.webp"
+        },
+        {
+          "name": "Ridhatul Hamidah",
+          "photoUrl": "/images/osis-sekbid/sekbid-1-ridhatul-hamidah.webp"
+        },
+        {
+          "name": "Nazwa Daniansyah",
+          "photoUrl": "/images/osis-sekbid/sekbid-1-nazwa-daniansyah.webp"
+        },
+        {
+          "name": "Hilda Munjiah",
+          "photoUrl": "/images/osis-sekbid/sekbid-1-hilda-munjiah.webp"
+        }
       ]
     },
     {
@@ -54,12 +70,22 @@
       "code": "SEKBID 2",
       "name": "Budi Pekerti Luhur atau Akhlak Mulia",
       "coordinator": {
-        "name": "Vira Aswinda"
+        "name": "Vira Aswinda",
+        "photoUrl": "/images/osis-sekbid/sekbid-2-koordinator.webp"
       },
       "members": [
-        { "name": "Jihan Nuraeni" },
-        { "name": "Ghiyas Innamul Haq" },
-        { "name": "Ridho Priatna" }
+        {
+          "name": "Jihan Nuraeni",
+          "photoUrl": "/images/osis-sekbid/sekbid-2-jihan-nuraeni.webp"
+        },
+        {
+          "name": "Ghiyas Innamul Haq",
+          "photoUrl": "/images/osis-sekbid/sekbid-2-ghiyas-innamul-haq.webp"
+        },
+        {
+          "name": "Ridho Priatna",
+          "photoUrl": "/images/osis-sekbid/sekbid-2-ridho-priatna.webp"
+        }
       ]
     },
     {
@@ -67,14 +93,30 @@
       "code": "SEKBID 3",
       "name": "Kepribadian Unggul, Wawasan Kebangsaan, dan Bela Negara",
       "coordinator": {
-        "name": "Firza Ramandha Nugraha"
+        "name": "Firza Ramandha Nugraha",
+        "photoUrl": "/images/osis-sekbid/sekbid-3-koordinator.webp"
       },
       "members": [
-        { "name": "Khiran Meiliana Susanto" },
-        { "name": "Fahira Rahma Qalbina" },
-        { "name": "Keisha Adya Mecca" },
-        { "name": "Aulia Dwi Permana" },
-        { "name": "Denis Al Khahfi" }
+        {
+          "name": "Khiran Meiliana Susanto",
+          "photoUrl": "/images/osis-sekbid/sekbid-3-khiran-meiliana-susanto.webp"
+        },
+        {
+          "name": "Fahira Rahma Qalbina",
+          "photoUrl": "/images/osis-sekbid/sekbid-3-fahira-rahma-qalbina.webp"
+        },
+        {
+          "name": "Keisha Adya Mecca",
+          "photoUrl": "/images/osis-sekbid/sekbid-3-keisha-adya-mecca.webp"
+        },
+        {
+          "name": "Aulia Dwi Permana",
+          "photoUrl": "/images/osis-sekbid/sekbid-3-aulia-dwi-permana.webp"
+        },
+        {
+          "name": "Denis Al Khahfi",
+          "photoUrl": "/images/osis-sekbid/sekbid-3-denis-al-khahfi.webp"
+        }
       ]
     },
     {
@@ -82,14 +124,30 @@
       "code": "SEKBID 4",
       "name": "Prestasi Akademik, Seni, dan Olahraga Sesuai Minat dan Bakat",
       "coordinator": {
-        "name": "Ajeng Permata Hati"
+        "name": "Ajeng Permata Hati",
+        "photoUrl": "/images/osis-sekbid/sekbid-4-koordinator.webp"
       },
       "members": [
-        { "name": "Yolanda Oktavia" },
-        { "name": "Rengganis Salindri Senja" },
-        { "name": "Chairunnisa Salsabilla Putri" },
-        { "name": "Raisya Putri Patria" },
-        { "name": "Syahnaz Aurelia Hilman" }
+        {
+          "name": "Yolanda Oktavia",
+          "photoUrl": "/images/osis-sekbid/sekbid-4-yolanda-oktavia.webp"
+        },
+        {
+          "name": "Rengganis Salindri Senja",
+          "photoUrl": "/images/osis-sekbid/sekbid-4-rengganis-salindri-senja.webp"
+        },
+        {
+          "name": "Chairunnisa Salsabilla Putri",
+          "photoUrl": "/images/osis-sekbid/sekbid-4-chairunnisa-salsabilla-putri.webp"
+        },
+        {
+          "name": "Raisya Putri Patria",
+          "photoUrl": "/images/osis-sekbid/sekbid-4-raisya-putri-patria.webp"
+        },
+        {
+          "name": "Syahnaz Aurelia Hilman",
+          "photoUrl": "/images/osis-sekbid/sekbid-4-syahnaz-aurelia-hilman.webp"
+        }
       ]
     },
     {
@@ -97,14 +155,25 @@
       "code": "SEKBID 5",
       "name": "Demokrasi, Hak Asasi Manusia, Pendidikan Politik, Lingkungan Hidup, Kepekaan dan Toleransi Sosial Konteks Masyarakat Plural",
       "coordinator": {
-        "name": "M. Fikriyandi"
+        "name": "M. Fikriyandi",
+        "photoUrl": "/images/osis-sekbid/sekbid-5-koordinator.webp"
       },
       "members": [
-        { "name": "Nurrizka Maharani Putri" },
-        { "name": "Dera Rusmiati" },
-        { "name": "Yusriyyah Nurrii Husni" },
-        { "name": "Zahra Septinariah" },
-        { "name": "Nazwa Fauziah" }
+        {
+          "name": "Nurrizka Maharani Putri"
+        },
+        {
+          "name": "Dera Rusmiati",
+          "photoUrl": "/images/osis-sekbid/sekbid-5-dera-rusmiati.webp"
+        },
+        {
+          "name": "Zahra Septinariah",
+          "photoUrl": "/images/osis-sekbid/sekbid-5-zahra-septinariah.webp"
+        },
+        {
+          "name": "Nazwa Fauziah",
+          "photoUrl": "/images/osis-sekbid/sekbid-5-nazwa-fauziah.webp"
+        }
       ]
     },
     {
@@ -112,13 +181,26 @@
       "code": "SEKBID 6",
       "name": "Kreativitas, Keterampilan, dan Kewirausahaan",
       "coordinator": {
-        "name": "Nursyifa Assawwala"
+        "name": "Nursyifa Assawwala",
+        "photoUrl": "/images/osis-sekbid/sekbid-6-koordinator.webp"
       },
       "members": [
-        { "name": "Raisa Aurelia Ramadhani" },
-        { "name": "Devi Siti Larasati" },
-        { "name": "Ayu Handini" },
-        { "name": "Maulida Kamalia Habsoh" }
+        {
+          "name": "Raisa Aurelia Ramadhani",
+          "photoUrl": "/images/osis-sekbid/sekbid-6-raisa-aurelia-ramadhani.webp"
+        },
+        {
+          "name": "Devi Siti Larasati",
+          "photoUrl": "/images/osis-sekbid/sekbid-6-devi-siti-larasati.webp"
+        },
+        {
+          "name": "Ayu Handini",
+          "photoUrl": "/images/osis-sekbid/sekbid-6-ayu-handini.webp"
+        },
+        {
+          "name": "Maulida Kamalia Habsoh",
+          "photoUrl": "/images/osis-sekbid/sekbid-6-maulida-kamalia-habsoh.webp"
+        }
       ]
     },
     {
@@ -126,13 +208,26 @@
       "code": "SEKBID 7",
       "name": "Kualitas Jasmani, Kesehatan dan Gizi Berbasis Sumber Gizi yang Terdiversifikasi",
       "coordinator": {
-        "name": "M. Nizar Khadafi"
+        "name": "M. Nizar Khadafi",
+        "photoUrl": "/images/osis-sekbid/sekbid-7-koordinator.webp"
       },
       "members": [
-        { "name": "Fauziyah Kamiliya Imtiyaz" },
-        { "name": "Nacila Septyana Rinaldy" },
-        { "name": "Resti Suswanti" },
-        { "name": "Gema Ramadhan" }
+        {
+          "name": "Fauziyah Kamiliya Imtiyaz",
+          "photoUrl": "/images/osis-sekbid/sekbid-7-fauziyah-kamiliya-imtiyaz.webp"
+        },
+        {
+          "name": "Nacila Septyana Rinaldy",
+          "photoUrl": "/images/osis-sekbid/sekbid-7-nacila-septyana-rinaldy.webp"
+        },
+        {
+          "name": "Resti Suswanti",
+          "photoUrl": "/images/osis-sekbid/sekbid-7-resti-suswanti.webp"
+        },
+        {
+          "name": "Gema Ramadhan",
+          "photoUrl": "/images/osis-sekbid/sekbid-7-gema-ramadhan.webp"
+        }
       ]
     },
     {
@@ -140,14 +235,25 @@
       "code": "SEKBID 8",
       "name": "Sastra dan Budaya",
       "coordinator": {
-        "name": "Siti Julfa"
+        "name": "Siti Julfa",
+        "photoUrl": "/images/osis-sekbid/sekbid-8-koordinator.webp"
       },
       "members": [
-        { "name": "Destiana Dwi Putri" },
-        { "name": "Nikeisha Laiqa Fazila" },
-        { "name": "Siti Fadilah" },
-        { "name": "Salfa Julianti" },
-        { "name": "Kiara Dwi Ramadhani" }
+        {
+          "name": "Destiana Dwi Putri"
+        },
+        {
+          "name": "Siti Fadilah",
+          "photoUrl": "/images/osis-sekbid/sekbid-8-siti-fadilah.webp"
+        },
+        {
+          "name": "Salfa Julianti",
+          "photoUrl": "/images/osis-sekbid/sekbid-8-salfa-julianti.webp"
+        },
+        {
+          "name": "Kiara Dwi Ramadhani",
+          "photoUrl": "/images/osis-sekbid/sekbid-8-kiara-dwi-ramadhani.webp"
+        }
       ]
     },
     {
@@ -155,12 +261,18 @@
       "code": "SEKBID 9",
       "name": "Teknologi Informasi dan Komunikasi",
       "coordinator": {
-        "name": "Aleyda Rachma"
+        "name": "Aleyda Rachma",
+        "photoUrl": "/images/osis-sekbid/sekbid-9-koordinator.webp"
       },
       "members": [
-        { "name": "Alfi Muhammad Fadlan" },
-        { "name": "Fuzia Septirhamdona" },
-        { "name": "Amaira Nissa Ramadhani" }
+        {
+          "name": "Alfi Muhammad Fadlan",
+          "photoUrl": "/images/osis-sekbid/sekbid-9-alfi-muhammad-fadlan.webp"
+        },
+        {
+          "name": "Amaira Nissa Ramadhani",
+          "photoUrl": "/images/osis-sekbid/sekbid-9-amaira-nissa-ramadhani.webp"
+        }
       ]
     },
     {
@@ -168,12 +280,22 @@
       "code": "SEKBID 10",
       "name": "Komunikasi Dalam Bahasa Inggris",
       "coordinator": {
-        "name": "Syifa Lestari"
+        "name": "Syifa Lestari",
+        "photoUrl": "/images/osis-sekbid/sekbid-10-koordinator.webp"
       },
       "members": [
-        { "name": "Fahriz Ananda Pratama" },
-        { "name": "Khanesya Adinda Syahrifa" },
-        { "name": "Kikania Rebee Muslimah" }
+        {
+          "name": "Fahriz Ananda Pratama",
+          "photoUrl": "/images/osis-sekbid/sekbid-10-fahriz-ananda-pratama.webp"
+        },
+        {
+          "name": "Khanesya Adinda Syahrifa",
+          "photoUrl": "/images/osis-sekbid/sekbid-10-khanesya-adinda-syahrifa.webp"
+        },
+        {
+          "name": "Kikania Rebee Muslimah",
+          "photoUrl": "/images/osis-sekbid/sekbid-10-kikania-rebee-muslimah.webp"
+        }
       ]
     }
   ]
